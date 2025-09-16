@@ -9,7 +9,7 @@ app.use(cookieParser(process.env.COOKIE_SECRET));
 app.use(express.json());
 app.use(
     cors({
-        origin: ["https://mern-job-portal-seven.vercel.app","http://localhost:5173"],
+        origin: ["https://job-portal-client-coral-iota.vercel.app/","http://localhost:5173"],
         methods: ["GET,POST,DELETE,PUT,PATCH"],
         credentials: true,
     })
